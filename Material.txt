@@ -1,0 +1,10 @@
+Arduino Pro Micro
+
+https://www.amazon.de/Board-Modul-Atmega32U4-USB-Programmier-Entwicklungsboard-Mikrocontroller-kompatibel/dp/B0FMNZ7PQL/ref=sr_1_6?adgrpid=117849841395&dib=eyJ2IjoiMSJ9.Hrbd2FjrdryEm4xllydDadDT57uvkfqp-Zg84l2oeFRwtLNieWH1onrvHOl4brwNgGEP3D9EcOVbHkwXurYsTDorBXTH-TS3SUXQfo_FuPiBiuaFkWcM9Yv_mx_et1_1wuM1LeJOMPbDACaw0uEv7kEzJEyl2rPHk2tAQpn2LAHOKHiK_iJqCNuHmNpSvTQZ3BmjqQCJekBZq7gezT_DuyOUWNeltjDjCBcgAmi_CwjX-7vsiFtwmenuk-sKNiZ7d-IcbY21zALIaeL8Zy1bwyFdjlwFQQipHAkBGxk-mf4.WQVpf_RoT8kmKcQQd2WtPTHw56lA6K0uvSmuYI7I24A&dib_tag=se&hvadid=676525623001&hvdev=c&hvexpln=0&hvlocphy=9195910&hvnetw=g&hvocijid=11603481951957106445--&hvqmt=b&hvrand=11603481951957106445&hvtargid=kwd-299783697839&hydadcr=8361_2353199&keywords=pro+micro+5v+16mhz&mcid=7a382ee1f1f43ed891e8d40e9114c034&qid=1767797955&sr=8-6
+
+USB C Datenkabel 
+https://www.amazon.de/CAKOBLE-Daten%C3%BCbertragung-Schnellladekabel-Video%C3%BCbertragung-USB-C-Ger%C3%A4te/dp/B0FBW9MFYT?utm_source=chatgpt.com&th=1
+
+12 Relais mit Optokoppler 
+
+https://www.amazon.de/CAKOBLE-Daten%C3%BCbertragung-Schnellladekabel-Video%C3%BCbertragung-USB-C-Ger%C3%A4te/dp/B0FBW9MFYT?utm_source=chatgpt.com&th=1
